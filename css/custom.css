@@ -6,36 +6,47 @@
 /* ---------- 1. 变量 ---------- */
 :root,
 [data-theme='light'] {
-  --c-bg: #f4f7fb;
-  --c-bg-soft: #eaf0f7;
-  --c-card: #ffffff;
-  --c-card-2: #f7fafc;
-  --c-border: #dbe4ee;
-  --c-border-strong: #b7c7d8;
-  --c-text: #243244;
-  --c-text-strong: #0f172a;
-  --c-muted: #64748b;
-  --c-accent: #0891b2;
-  --c-accent-2: #0e7490;
-  --c-accent-soft: rgba(8, 145, 178, .09);
-  --c-shadow: 0 8px 28px rgba(15, 23, 42, .06);
-  --c-selection: rgba(8, 145, 178, .18);
-  --c-code-bg: #0b1118;
-  --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+  --c-bg: #FAF7FC;
+  --c-bg-soft: #F3EDF8;
+  --c-card: #FFFFFF;
+  --c-card-2: #F7F1FB;
+  --c-border: rgba(60, 30, 90, .11);
+  --c-border-strong: rgba(60, 30, 90, .24);
+  --c-text: #3B3146;
+  --c-text-strong: #1B1224;
+  --c-muted: #6B6079;
+  --c-accent: #6D4AF0;
+  --c-accent-2: #5A34E0;
+  --c-accent-soft: rgba(109, 74, 240, .08);
+  --c-shadow: none;
+  --c-selection: rgba(109, 74, 240, .18);
+  --c-code-bg: #17101F;
+  --c-rose: #C15C82;
+  --c-teal: #2F7F72;
+  --c-grid: rgba(80, 45, 120, .05);
+  --c-glow-a: rgba(109, 74, 240, .10);
+  --c-glow-b: rgba(193, 92, 130, .06);
+  --c-hero:
+    linear-gradient(to right, var(--c-grid) 1px, transparent 1px) 0 0 / calc(100% / 6) 100%,
+    radial-gradient(50% 55% at 84% 2%, var(--c-glow-a), transparent 70%),
+    radial-gradient(38% 42% at 6% 96%, var(--c-glow-b), transparent 72%),
+    var(--c-bg);
+  --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, Georgia, serif;
+  --font-sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, "SFMono-Regular", Consolas, monospace;
 
-  /* 固定深色导航，两套主题共用 */
-  --c-nav-bg: rgba(8, 12, 18, .80);
-  --c-nav-text: rgba(238, 246, 255, .92);
-  --c-nav-muted: rgba(200, 214, 229, .62);
-  --c-nav-border: rgba(148, 183, 220, .14);
+  /* 固定导航：浅色主题下为浅底 */
+  --c-nav-bg: rgba(250, 247, 252, .82);
+  --c-nav-text: #1B1224;
+  --c-nav-muted: rgba(27, 18, 36, .58);
+  --c-nav-border: rgba(60, 30, 90, .10);
 
-  /* Butterfly 变量 */
   --global-bg: var(--c-bg);
   --font-color: var(--c-text);
   --card-bg: var(--c-card);
   --card-meta: var(--c-muted);
   --text-highlight-color: var(--c-text-strong);
-  --text-bg-hover: rgba(8, 145, 178, .12);
+  --text-bg-hover: rgba(109, 74, 240, .10);
   --light-grey: var(--c-muted);
   --dark-grey: var(--c-border-strong);
   --white: #ffffff;
@@ -53,7 +64,7 @@
   --tab-button-active-bg: var(--c-card);
   --sidebar-bg: var(--c-card);
   --sidebar-menu-bg: var(--c-bg-soft);
-  --btn-hover-color: var(--c-accent-2);
+  --btn-hover-color: #ffffff;
   --btn-color: #ffffff;
   --btn-bg: var(--c-accent);
   --blockquote-color: var(--c-muted);
@@ -67,35 +78,53 @@
   --scrollbar-color: var(--c-border-strong);
   --default-bg-color: var(--c-bg-soft);
   --zoom-bg: var(--c-bg);
-  --mark-bg: rgba(7, 11, 16, .42);
+  --mark-bg: rgba(27, 18, 36, .12);
 }
 
 [data-theme='dark'] {
-  --c-bg: #0a0e14;
-  --c-bg-soft: #0e141c;
-  --c-card: #101822;
-  --c-card-2: #131d29;
-  --c-border: #1c2836;
-  --c-border-strong: #2b3b4e;
-  --c-text: #c8d6e5;
-  --c-text-strong: #eef6ff;
-  --c-muted: #7f91a5;
-  --c-accent: #22d3ee;
-  --c-accent-2: #06b6d4;
-  --c-accent-soft: rgba(34, 211, 238, .10);
+  --c-bg: #0B0712;
+  --c-bg-soft: #0F0A19;
+  --c-card: #110B1B;
+  --c-card-2: #150E22;
+  --c-border: rgba(196, 170, 255, .11);
+  --c-border-strong: rgba(196, 170, 255, .24);
+  --c-text: #E9E3F2;
+  --c-text-strong: #F6F1FA;
+  --c-muted: #A79DB8;
+  --c-accent: #B69CFF;
+  --c-accent-2: #8B6BFF;
+  --c-accent-soft: rgba(182, 156, 255, .11);
   --c-shadow: none;
-  --c-selection: rgba(34, 211, 238, .22);
-  --c-code-bg: #0b1118;
+  --c-selection: rgba(182, 156, 255, .22);
+  --c-code-bg: #0C0716;
+  --c-rose: #F0B7C8;
+  --c-teal: #9BD9CB;
+  --c-grid: rgba(196, 170, 255, .05);
+  --c-glow-a: rgba(124, 92, 255, .20);
+  --c-glow-b: rgba(240, 183, 200, .07);
+  --c-hero:
+    linear-gradient(to right, var(--c-grid) 1px, transparent 1px) 0 0 / calc(100% / 6) 100%,
+    radial-gradient(50% 55% at 84% 2%, var(--c-glow-a), transparent 70%),
+    radial-gradient(38% 42% at 6% 96%, var(--c-glow-b), transparent 72%),
+    var(--c-bg);
+  --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", SimSun, Georgia, serif;
+  --font-sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  --c-nav-bg: rgba(11, 7, 18, .74);
+  --c-nav-text: #F2EDF8;
+  --c-nav-muted: rgba(230, 222, 245, .62);
+  --c-nav-border: rgba(196, 170, 255, .14);
 
   --global-bg: var(--c-bg);
   --font-color: var(--c-text);
   --card-bg: var(--c-card);
   --card-meta: var(--c-muted);
   --text-highlight-color: var(--c-text-strong);
-  --text-bg-hover: rgba(34, 211, 238, .16);
+  --text-bg-hover: rgba(182, 156, 255, .16);
   --light-grey: var(--c-muted);
   --dark-grey: var(--c-border-strong);
-  --white: #eef6ff;
+  --white: #F6F1FA;
   --hr-border: var(--c-border);
   --hr-before-color: var(--c-accent);
   --search-bg: var(--c-bg-soft);
@@ -110,8 +139,8 @@
   --tab-button-active-bg: var(--c-card);
   --sidebar-bg: var(--c-card);
   --sidebar-menu-bg: var(--c-bg-soft);
-  --btn-hover-color: var(--c-accent-2);
-  --btn-color: #04141a;
+  --btn-hover-color: #0B0712;
+  --btn-color: #0B0712;
   --btn-bg: var(--c-accent);
   --blockquote-color: var(--c-muted);
   --blockquote-bg: var(--c-accent-soft);
@@ -124,9 +153,8 @@
   --scrollbar-color: var(--c-border-strong);
   --default-bg-color: var(--c-bg-soft);
   --zoom-bg: var(--c-bg);
-  --mark-bg: rgba(7, 11, 16, .35);
+  --mark-bg: rgba(11, 7, 18, .45);
 }
-
 /* ---------- 2. 基础 ---------- */
 html {
   background: var(--c-bg);
@@ -199,6 +227,22 @@ body {
   font-size: .92rem;
   font-weight: 600;
   letter-spacing: .16em;
+}
+
+#nav #blog-info .site-icon {
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+  border: 1px solid rgba(182, 156, 255, .35);
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 16px rgba(182, 156, 255, .18);
+  transition: box-shadow .3s ease, transform .3s ease;
+}
+
+#nav #blog-info:hover .site-icon {
+  box-shadow: 0 0 22px rgba(182, 156, 255, .35);
+  transform: rotate(6deg);
 }
 
 #nav .menus_items .menus_item {
@@ -289,8 +333,41 @@ body {
   left: 50%;
   width: 100%;
   max-width: 1000px;
-  padding: 0 28px;
+  padding: 0 28px 0 176px;
   transform: translate(-50%, -50%);
+}
+
+/* 首页头像 */
+#site-info .site-avatar {
+  position: absolute;
+  top: 50%;
+  left: 28px;
+  width: 112px;
+  height: 112px;
+  padding: 4px;
+  border-radius: 50%;
+  background: conic-gradient(from 180deg, var(--c-accent), rgba(182, 156, 255, .08), var(--c-accent));
+  box-shadow:
+    0 0 0 1px rgba(182, 156, 255, .28),
+    0 0 48px rgba(182, 156, 255, .22);
+  transform: translateY(-50%);
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+
+#site-info .site-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 2px solid #0B0712;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+#site-info .site-avatar:hover {
+  box-shadow:
+    0 0 0 1px rgba(182, 156, 255, .5),
+    0 0 64px rgba(182, 156, 255, .34);
+  transform: translateY(-50%) rotate(3deg) scale(1.04);
 }
 
 #site-info::before {
@@ -314,7 +391,7 @@ body {
   font-family: var(--font-mono);
   font-size: clamp(2.1rem, 5.5vw, 3.4rem);
   letter-spacing: .06em;
-  text-shadow: 0 0 40px rgba(34, 211, 238, .15);
+  text-shadow: 0 0 40px rgba(182, 156, 255, .15);
 }
 
 #page-header #site-subtitle {
@@ -359,7 +436,7 @@ body {
 
 #post-info #post-meta .post-meta-categories {
   margin-left: 16px;
-  color: #67e8f9;
+  color: #C9B8FF;
 }
 
 #post-info #post-meta .post-meta-categories::before {
@@ -369,7 +446,7 @@ body {
 }
 
 #post-info #post-meta .post-meta-categories a {
-  color: #67e8f9;
+  color: #C9B8FF;
 }
 
 /* ---------- 5. 页面布局 ---------- */
@@ -1319,7 +1396,23 @@ figure.highlight .code-lang {
   }
 
   #page-header.full_page #site-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
     padding: 0 20px;
+  }
+
+  #site-info .site-avatar {
+    position: static;
+    order: -1;
+    width: 84px;
+    height: 84px;
+    margin-bottom: 18px;
+    transform: none;
+  }
+
+  #site-info .site-avatar:hover {
+    transform: rotate(3deg) scale(1.04);
   }
 
   #page-header #site-title {
